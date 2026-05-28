@@ -1,0 +1,21 @@
+{
+  "title": "DT QR-kód Generátor",
+  "description": "Ez az eszköz Deutsche Telekom stílusú QR-kódot hoz létre egy URL-ből",
+  "urlLabel": "URL megadása",
+  "urlPlaceholder": "https://www.telekom.de",
+  "styleLabel": "Stílus",
+  "styleSquares": "Négyzetek",
+  "styleDots": "Pontok",
+  "styleRounded": "Lekerekített",
+  "cornerLabel": "Sarok",
+  "cornerSquare": "Négyzet",
+  "cornerDots": "Pontok",
+  "cornerRounded": "Lekerekített",
+  "colorLabel": "Szín",
+  "colorBlack": "Fekete",
+  "colorGrey": "Szürke",
+  "colorMagenta": "Magenta",
+  "colorBlue": "Kék",
+  "download": "Letöltés",
+  "language": "Nyelv"
+}

@@ -1,0 +1,1 @@
+create a web app based on the specifications in "product spec.md" in auto-mode

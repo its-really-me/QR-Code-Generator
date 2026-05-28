@@ -1,0 +1,21 @@
+{
+  "title": "Γεννήτρια QR Κωδικού DT",
+  "description": "Αυτό το εργαλείο δημιουργεί έναν QR κωδικό στυλ Deutsche Telekom από μια URL",
+  "urlLabel": "Εισαγωγή URL",
+  "urlPlaceholder": "https://www.telekom.de",
+  "styleLabel": "Στυλ",
+  "styleSquares": "Τετράγωνα",
+  "styleDots": "Κουκκίδες",
+  "styleRounded": "Στρογγυλό",
+  "cornerLabel": "Γωνία",
+  "cornerSquare": "Τετράγωνο",
+  "cornerDots": "Κουκκίδες",
+  "cornerRounded": "Στρογγυλό",
+  "colorLabel": "Χρώμα",
+  "colorBlack": "Μαύρο",
+  "colorGrey": "Γκρι",
+  "colorMagenta": "Ματζέντα",
+  "colorBlue": "Μπλε",
+  "download": "Λήψη",
+  "language": "Γλώσσα"
+}

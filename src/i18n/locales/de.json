@@ -1,0 +1,21 @@
+{
+  "title": "DT QR-Code Generator",
+  "description": "Dieses kleine Tool erstellt einen Deutsche Telekom Stil QR-Code aus einer URL",
+  "urlLabel": "URL eingeben",
+  "urlPlaceholder": "https://www.telekom.de",
+  "styleLabel": "Stil",
+  "styleSquares": "Quadrate",
+  "styleDots": "Punkte",
+  "styleRounded": "Abgerundet",
+  "cornerLabel": "Ecken",
+  "cornerSquare": "Quadrat",
+  "cornerDots": "Punkte",
+  "cornerRounded": "Abgerundet",
+  "colorLabel": "Farbe",
+  "colorBlack": "Schwarz",
+  "colorGrey": "Grau",
+  "colorMagenta": "Magenta",
+  "colorBlue": "Blau",
+  "download": "Herunterladen",
+  "language": "Sprache"
+}
