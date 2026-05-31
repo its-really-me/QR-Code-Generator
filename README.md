@@ -1,15 +1,15 @@
-# DT QR Code Generator
+# QR Code Generator
 
-A React web application that generates Deutsche Telekom style QR codes from any URL. The QR code embeds the official Telekom T logo in the center and supports configurable dot styles, corner styles, and colors.
+A React web application that generates QR codes from any URL. Optionally embed a custom logo in the center, and configure dot styles, corner styles, and colors.
 
 ## Features
 
-- Telekom T logo embedded in the center of every QR code
+- Optional logo upload embedded in the center of the QR code
 - Three dot styles: Squares, Dots, Rounded
 - Three corner styles: Square, Dots, Digits
 - Four color options: Black, Grey, Magenta, Blue
 - Multi-language UI: English, German, Greek, Hungarian, Polish
-- Download as PNG (`t-<url>.png`)
+- Download as PNG
 - Dockerized, deployable to Google Cloud Run
 
 ## Requirements
@@ -24,7 +24,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173). The Vite dev server automatically proxies the Telekom logo via its plugin middleware.
+Open [http://localhost:5173](http://localhost:5173).
 
 ## Production Build
 
@@ -33,21 +33,21 @@ npm run build
 npm start
 ```
 
-The Express server serves the built React app from `dist/` and proxies the Telekom logo at `/api/logo`.
+The Express server serves the built React app from `dist/`.
 
 ## Docker
 
 ```bash
-docker build -t dt-qr-generator .
-docker run -p 3000:3000 dt-qr-generator
+docker build -t qr-generator .
+docker run -p 3000:3000 qr-generator
 ```
 
 ## Deploy to Google Cloud Run
 
 ```bash
-gcloud builds submit --tag gcr.io/<PROJECT_ID>/dt-qr-generator
-gcloud run deploy dt-qr-generator \
-  --image gcr.io/<PROJECT_ID>/dt-qr-generator \
+gcloud builds submit --tag gcr.io/<PROJECT_ID>/qr-generator
+gcloud run deploy qr-generator \
+  --image gcr.io/<PROJECT_ID>/qr-generator \
   --platform managed \
   --region europe-west1 \
   --allow-unauthenticated
@@ -63,7 +63,6 @@ Client (Browser)
 
 Server (Node.js / Cloud Run)
   └── Express
-        ├── GET /api/logo   →  proxies Telekom logo (avoids CORS on canvas)
         └── /*              →  serves React SPA from dist/
 ```
 
